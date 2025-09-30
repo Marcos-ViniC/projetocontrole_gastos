@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Gastos pessoais</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+ <h1>CONTROLE DE GASTOS PESSOAIS</h1> <!--TITULO-->
+
+<div class="container">
+  <h2>ADICIONE AS INFORMAÇÕES AQUI</h2>
+
+  <!-- Formulário + filtro juntos -->
+  <div class="form-filtro">
+    <form id="form">
+      <input type="text" id="descricao" placeholder="Descrição" required>
+      <input type="number" id="valor" placeholder="Valor" required>
+      <select id="categoriaItem">
+        <option value="Alimentação">Alimentação</option>
+        <option value="Transporte">Transporte</option>
+        <option value="Lazer">Lazer</option>
+        <option value="Outros">Outros</option>
+      </select>
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <div class="filtro">
+      <label for="categoriaFiltro">Filtrar por categoria:</label>
+      <select id="categoriaFiltro">
+        <option value="Todos">Todos</option>
+        <option value="Alimentação">Alimentação</option>
+        <option value="Transporte">Transporte</option>
+        <option value="Lazer">Lazer</option>
+        <option value="Outros">Outros</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Lista de gastos -->
+  <ul id="lista-gastos"></ul>
+
+  <!-- Total descendo com a lista -->
+  <p class="total">💰 Total: R$ <span id="total">0.00</span></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
